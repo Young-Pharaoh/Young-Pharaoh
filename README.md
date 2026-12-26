@@ -63,5 +63,3 @@ Built a Python geospatial tool that automated checks on **10,000+ records**, cut
 <p>
   <a href="https://github.com/young-pharaoh"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=young-pharaoh&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=young-pharaoh&amp;skin=blueprint-cad&amp;mode=light" alt="Contribution activity" width="100%"></picture></a>
 </p>
-
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a></sub>
