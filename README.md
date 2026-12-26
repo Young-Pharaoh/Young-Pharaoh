@@ -13,8 +13,8 @@
 
 Hi, I’m **Abdu Tarek** (Abdulrahman Tareq), a Software Engineering student at Escuela Politécnica Nacional in Quito. I build backend systems in **Java and Python** and automate work that used to take days.
 
-- 🎯 **Looking for:** full-time backend and cloud roles, remote (any time zone) or in Quito
-- 🎓 **Graduating:** late 2027 or early 2028
+- 🎯 **Looking for:** real opportunities to grow and learn
+- 🎓 **Graduating:** late 2027 
 - 🗣️ **Languages:** Arabic (native), English (C2), Spanish (fluent)
 
 ## `$ cat experience/iqvia.md`
